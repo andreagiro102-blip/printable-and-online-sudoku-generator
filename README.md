@@ -5,7 +5,7 @@
 **Nine by nine, solved on screen or paper.**  
 A zero-dependency editorial Sudoku generator & interactive solver with verified unique solutions across four graded difficulties, plus an A4 Print Studio with compact answer keys.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-c8603f?style=flat-square&logo=github)](https://andreagiro102-blip.github.io/sudoku-press/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-c8603f?style=flat-square&logo=github)](https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2f4858?style=flat-square)
 ![MIT License](https://img.shields.io/badge/License-MIT-1d1b18?style=flat-square)
 
@@ -87,8 +87,8 @@ Enable **Include Answer Key page** to append neatly formatted mini-grids on the 
 No build step or package installation is required — just serve the folder with any static HTTP server (needed for ES Modules):
 
 ```bash
-git clone https://github.com/andreagiro102-blip/sudoku-press.git
-cd sudoku-press
+git clone https://github.com/andreagiro102-blip/printable-and-online-sudoku-generator.git
+cd printable-and-online-sudoku-generator
 
 # Run with Node, Python, or any static server
 npx serve .
@@ -110,7 +110,7 @@ node --test tests/engine.test.js
 ## Project Structure
 
 ```text
-sudoku-press/
+printable-and-online-sudoku-generator/
 ├── index.html          # Semantic editorial shell (Play Online + Print Studio + A4 Print Root)
 ├── src/
 │   ├── engine.js       # Deterministic PRNG, bitmask MRV solver, human logic grader & hint engine
