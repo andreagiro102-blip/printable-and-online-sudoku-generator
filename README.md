@@ -5,13 +5,18 @@
 **Nine by nine, solved on screen or paper.**  
 A zero-dependency editorial Sudoku generator & interactive solver with verified unique solutions across four graded difficulties, plus an A4 Print Studio with compact answer keys.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-c8603f?style=flat-square&logo=github)](https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/)
+[![Open Live App](https://img.shields.io/badge/PLAY_ONLINE_%26_PRINT_A4-Open_Live_App-c8603f?style=for-the-badge)](https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/)
+
+### [**andreagiro102-blip.github.io/printable-and-online-sudoku-generator ↗**](https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/)
+
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2f4858?style=flat-square)
 ![MIT License](https://img.shields.io/badge/License-MIT-1d1b18?style=flat-square)
 
 <br>
 
-<img src="assets/play-online.png" alt="Sudoku Press interactive online solver with logical hint inspector and pencil notes" width="840">
+<a href="https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/">
+  <img src="assets/play-online.png" alt="Sudoku Press interactive online solver with logical hint inspector and pencil notes" width="840">
+</a>
 
 </div>
 
@@ -82,9 +87,12 @@ Enable **Include Answer Key page** to append neatly formatted mini-grids on the 
 
 ---
 
-## Run Locally & Test
+## Use Online or Run Locally
 
-No build step or package installation is required — just serve the folder with any static HTTP server (needed for ES Modules):
+**Use online directly in your browser (no install required):**  
+**[https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/](https://andreagiro102-blip.github.io/printable-and-online-sudoku-generator/)**
+
+To run locally, no build step or package installation is required — just serve the folder with any static HTTP server (needed for ES Modules):
 
 ```bash
 git clone https://github.com/andreagiro102-blip/printable-and-online-sudoku-generator.git
